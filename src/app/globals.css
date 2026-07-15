@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --background: #f8f4ee; --foreground: #1c1917; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: radial-gradient(circle at 10% 0%, rgba(180, 126, 76, 0.12), transparent 30%), var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+.font-serif { font-family: var(--font-serif), Georgia, serif; }
+::selection { background: rgba(146, 64, 14, 0.22); }
